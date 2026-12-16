@@ -1,0 +1,5 @@
+{"sinais": [
+  {"nome": "Feiras de troca no bairro", "tema": "cultura", "forca": 3, "incerteza": 0.5, "horizonte_anos": 8, "eixo_x": -0.4, "eixo_y": 0.8, "indicador": "feiras de troca por ano no bairro"},
+  {"nome": "Aparelhos que ninguém consegue abrir", "tema": "tecnologia", "forca": 4, "incerteza": 0.4, "horizonte_anos": 5, "eixo_x": 0.8, "eixo_y": -0.6, "indicador": "parafusos proprietários novos por ano"},
+  {"nome": "Horta comunitária na escola", "tema": "comida", "forca": 2, "incerteza": 0.6, "horizonte_anos": 12, "eixo_x": -0.3, "eixo_y": 0.9, "indicador": "escolas com horta ativa na cidade"}
+]}
